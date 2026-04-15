@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Detailed Information | BiomedAccess</title>
+</head>
+<body>
+
+    <div class="nav-container">
+        <button class="menu-btn" onclick="toggleMenu()">MENU</button>
+        <div class="nav-menu" id="m">
+            <a href="../index.html" class="nav-link">Home Hub</a>
+            <a href="mission.html" class="nav-link">Our Mission</a>
+            <a href="info.html" class="nav-link" style="color: var(--green);">Detailed Info</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="signin.html" class="nav-link">Sign In</a>
+            <a href="signup.html" class="nav-link">Create Account</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1 style="font-size: 2.5rem; margin-bottom: 10px;">Platform <span class="green-text">Specifications</span></h1>
+        <p style="margin-bottom: 40px;">A comprehensive breakdown of the digital modules and clinical training protocols within BiomedAccess.</p>
+
+        <div class="info-grid">
+            
+            <div class="card module-box">
+                <span class="tech-tag">Module 01</span>
+                <h2>Advanced Hematology & Morphology</h2>
+                <p>This module provides high-fidelity simulations of blood film analysis and bone marrow aspirate reviews.</p>
+                <ul class="spec-list">
+                    <li><b>Red Cell Morphology:</b> Identifying Anisocytosis, Poikilocytosis, and inclusion bodies (Howell-Jolly, Heinz).</li>
+                    <li><b>White Cell Differential:</b> Mastering the 100-cell count and identifying shift-to-the-left patterns.</li>
+                    <li><b>Parasitology:</b> Identification of Malaria species (P. falciparum vs P. vivax) and Filariasis.</li>
+                    <li><b>Automation:</b> Interpretation of Scattergrams and Histograms from 5-part differential analyzers.</li>
+                </ul>
+            </div>
+
+            <div class="card module-box">
+                <span class="tech-tag">Module 02</span>
+                <h2>Biochemistry & Metabolic Profiling</h2>
+                <p>Focused on the chemical analysis of bodily fluids and the kinetics of enzyme reactions.</p>
+                <ul class="spec-list">
+                    <li><b>Renal & Liver Function:</b> Interpreting GFR, Creatinine clearance, and Bilirubin fractionation.</li>
+                    <li><b>Quality Control:</b> Creating Levey-Jennings charts and applying Westgard Rules for batch validation.</li>
+                    <li><b>Instrumentation:</b> Photometry principles, Ion-Selective Electrode (ISE) maintenance, and calibration.</li>
+                </ul>
+            </div>
+
+            <div class="card module-box">
+                <span class="tech-tag">Module 03</span>
+                <h2>Microbiology & Pathogen Identification</h2>
+                <p>Protocols for the isolation, culture, and sensitivity testing of clinical pathogens.</p>
+                <ul class="spec-list">
+                    <li><b>Bacteriology:</b> Gram staining, Ziehl-Neelsen (AFB) staining, and biochemical identification (Catalase, Coagulase).</li>
+                    <li><b>Antimicrobial Sensitivity (AST):</b> Mastering the Kirby-Bauer disk diffusion method and MIC interpretation.</li>
+                    <li><b>Media Preparation:</b> Standardization of Agar thickness and sterility testing.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="border: 1px dashed var(--green);">
+                <h2 class="green-text">Digital Tools Available</h2>
+                <p style="margin-top: 10px;">Every registered user has access to the following technical utilities:</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px;">
+                    <span style="border: 1px solid #1e293b; padding: 10px; border-radius: 5px;">Digital Cell Counter</span>
+                    <span style="border: 1px solid #1e293b; padding: 10px; border-radius: 5px;">Reference Range Library</span>
+                    <span style="border: 1px solid #1e293b; padding: 10px; border-radius: 5px;">SOP Template Generator</span>
+                    <span style="border: 1px solid #1e293b; padding: 10px; border-radius: 5px;">HPCZ Exam Prep Hub</span>
+                </div>
+            </div>
+
+        </div>
+
+        <footer style="text-align: center; margin-top: 60px;">
+            <p style="color: #475569;">Detailed Specs Version 2.0 | BiomedAccess Infrastructure</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("m");
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

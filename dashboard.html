@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Dashboard | BiomedAccess</title>
+</head>
+<body style="background: #050a14; overflow-x: hidden;">
+
+    <div class="dashboard-container">
+        
+        <div class="sidebar">
+            <h2 class="green-text" style="margin-bottom: 40px;">Biomed<span>Access</span></h2>
+            
+            <a href="#" class="dash-nav-link active" onclick="switchView('view-overview')">📊 Clinical Overview</a>
+            <a href="#" class="dash-nav-link" onclick="switchView('view-hematology')">🔬 Hematology Hub</a>
+            <a href="#" class="dash-nav-link" onclick="switchView('view-biochem')">🧪 Biochemistry</a>
+            <a href="#" class="dash-nav-link" onclick="switchView('view-micro')">🧫 Microbiology</a>
+            <hr style="border: 0; border-top: 1px solid #1e293b; margin: 20px 0;">
+            <a href="#" class="dash-nav-link" onclick="switchView('view-community')">🤝 Professional Community</a>
+            <a href="#" class="dash-nav-link" onclick="switchView('view-agent')">📢 Agent Portal</a>
+            
+            <p style="position: absolute; bottom: 20px; font-size: 0.6rem; color: #475569; padding: 0 20px;">v2.1 Clinical Residency</p>
+        </div>
+
+        <div class="top-actions">
+            <div class="action-icon" onclick="toggleDrop('notify-drop')">
+                🔔
+                <div id="notify-drop" class="drop-menu">
+                    <h4 class="green-text" style="border-bottom: 1px solid #1e293b; padding-bottom: 5px;">Notifications</h4>
+                    <div class="drop-item"><b>System:</b> Global Clinical Standards updated.</div>
+                    <div class="drop-item"><b>Community:</b> New Case Study live.</div>
+                </div>
+            </div>
+
+            <div class="action-icon" onclick="toggleDrop('msg-drop')">
+                ✉️
+                <div id="msg-drop" class="drop-menu">
+                    <h4 class="green-text" style="border-bottom: 1px solid #1e293b; padding-bottom: 5px;">Messages</h4>
+                    <div class="drop-item"><b>Senior Scientist:</b> SOP verified.</div>
+                    <button class="menu-btn" style="width:100%; margin-top:10px; font-size: 10px;">Open Inbox</button>
+                </div>
+            </div>
+
+            <div class="action-icon" onclick="toggleDrop('user-menu')" style="border-color: var(--green);">
+                👤
+                <div id="user-menu" class="drop-menu">
+                    <h4 class="green-text" id="menu-user-name" style="border-bottom: 1px solid #1e293b; padding-bottom: 5px;">Scientist</h4>
+                    <p style="font-size: 0.65rem; color: #94a3b8; margin: 8px 0;">Rank: Clinical Resident</p>
+                    
+                    <div class="drop-item" style="cursor: pointer;" onclick="switchView('view-settings')">⚙️ Settings</div>
+                    <div class="drop-item" style="cursor: pointer;">📄 Profile Details</div>
+                    
+                    <hr style="border: 0; border-top: 1px solid #1e293b; margin: 10px 0;">
+                    
+                    <button class="menu-btn" onclick="handleLogout()" style="width: 100%; background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid #ef4444; font-size: 0.7rem;">
+                        LOGOUT SESSION
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            
+            <header style="margin-bottom: 40px;">
+                <h1>Welcome, <span id="user-name" class="green-text">Scientist</span></h1>
+                <p style="color: #94a3b8;"><span id="greeting-time">Good Day</span> | International Clinical Residency</p>
+            </header>
+
+            <div id="view-overview" class="dash-view">
+                <div class="data-grid">
+                    <div class="data-tile">
+                        <p style="font-size: 0.75rem; color: #94a3b8;">MORPHOLOGY ARCHIVE</p>
+                        <h2 class="green-text">124</h2>
+                    </div>
+                    <div class="data-tile">
+                        <p style="font-size: 0.75rem; color: #94a3b8;">ACTIVE SCIENTISTS</p>
+                        <h2 class="green-text">86</h2>
+                    </div>
+                    <div class="data-tile" style="border-color: var(--green);">
+                        <p style="font-size: 0.75rem; color: #94a3b8;">RESIDENCY STATUS</p>
+                        <h2 class="green-text">VERIFIED</h2>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="green-text" style="margin-bottom: 20px;">Clinical Modules</h3>
+                    <div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #1e293b;">
+                        <span>Liver Function Interpretation</span>
+                        <span style="color: var(--green); font-size: 0.8rem; font-weight: bold; cursor: pointer;">OPEN</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="view-hematology" class="dash-view" style="display:none;">
+                <div class="card">
+                    <h2 class="green-text">🔬 Hematology Hub</h2>
+                    <p>Digital Morphology & Blood Film analysis.</p>
+                </div>
+            </div>
+
+            <div id="view-agent" class="dash-view" style="display:none;">
+                <div class="card">
+                    <h2 class="green-text">📢 Agent Portal</h2>
+                    <p>Independent recruitment and lead tracking.</p>
+                </div>
+            </div>
+
+            <div id="view-settings" class="dash-view" style="display:none;">
+                <div class="card">
+                    <h2 class="green-text">⚙️ Account Settings</h2>
+                    <div style="margin-top: 20px;">
+                        <label style="color: #94a3b8; font-size: 0.8rem;">DISPLAY NAME</label>
+                        <input type="text" id="setting-name" style="width: 100%; padding: 10px; background: #000; border: 1px solid #1e293b; color: #fff; margin-bottom: 20px;">
+                        <button class="menu-btn" onclick="updateName()">Update Identity</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // 1. IMPROVED DROPDOWN LOGIC
+        function toggleDrop(id) {
+            // Close all first
+            const drops = ['notify-drop', 'msg-drop', 'user-menu'];
+            drops.forEach(d => {
+                if(d !== id) document.getElementById(d).style.display = 'none';
+            });
+
+            var menu = document.getElementById(id);
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+            event.stopPropagation();
+        }
+
+        window.onclick = function() {
+            ['notify-drop', 'msg-drop', 'user-menu'].forEach(d => {
+                document.getElementById(d).style.display = 'none';
+            });
+        }
+
+        // 2. VIEW SWITCHER
+        function switchView(viewId) {
+            const views = document.getElementsByClassName('dash-view');
+            for (let i = 0; i < views.length; i++) { views[i].style.display = 'none'; }
+            document.getElementById(viewId).style.display = 'block';
+
+            const links = document.getElementsByClassName('dash-nav-link');
+            for (let i = 0; i < links.length; i++) { links[i].classList.remove('active'); }
+            
+            // Highlight the correct link if it was a sidebar click
+            if(event.currentTarget.classList.contains('dash-nav-link')) {
+                event.currentTarget.classList.add('active');
+            }
+        }
+
+        // 3. PERSONALIZATION & GREETING
+        window.onload = function() {
+            refreshUserDisplay();
+            
+            const hour = new Date().getHours();
+            const greetingDisplay = document.getElementById('greeting-time');
+            if (hour < 12) greetingDisplay.innerText = "Good Morning";
+            else if (hour < 18) greetingDisplay.innerText = "Good Afternoon";
+            else greetingDisplay.innerText = "Good Evening";
+        };
+
+        function refreshUserDisplay() {
+            const savedName = localStorage.getItem('biomed_user_name') || "Scientist";
+            document.getElementById('user-name').innerText = savedName;
+            document.getElementById('menu-user-name').innerText = savedName;
+            if(document.getElementById('setting-name')) {
+                document.getElementById('setting-name').value = savedName;
+            }
+        }
+
+        function updateName() {
+            const newName = document.getElementById('setting-name').value;
+            localStorage.setItem('biomed_user_name', newName);
+            refreshUserDisplay();
+            alert("Identity Updated.");
+        }
+
+        // 4. LOGOUT LOGIC
+        function handleLogout() {
+            if (confirm("Terminate clinical session?")) {
+                localStorage.removeItem('biomed_user_name');
+                window.location.href = "signin.html";
+            }
+        }
+    </script>
+</body>
+</html>

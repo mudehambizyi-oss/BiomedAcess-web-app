@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Contact Us | BiomedAccess</title>
+</head>
+<body>
+
+    <div class="nav-container">
+        <button class="menu-btn" onclick="toggleMenu()">MENU</button>
+        <div class="nav-menu" id="m">
+            <a href="../index.html" class="nav-link">Home Hub</a>
+            <a href="mission.html" class="nav-link">Our Mission</a>
+            <a href="info.html" class="nav-link">Detailed Info</a>
+            <a href="contact.html" class="nav-link" style="color: var(--green);">Contact Us</a>
+            <a href="signin.html" class="nav-link">Sign In</a>
+            <a href="signup.html" class="nav-link">Create Account</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1 style="font-size: 2.5rem; margin-bottom: 10px;">Get in <span class="green-text">Touch</span></h1>
+        <p style="margin-bottom: 40px;">Connect with the BiomedAccess team for clinical support, agent inquiries, or university intake guidance.</p>
+
+        <div class="contact-grid">
+            
+            <div class="card contact-form">
+                <h2 class="green-text" style="margin-bottom: 20px;">Send a Message</h2>
+                <form>
+                    <input type="text" placeholder="Your Full Name">
+                    <input type="email" placeholder="Email Address">
+                    <select style="width: 100%; padding: 12px; margin-bottom: 20px; background: #000; border: 1px solid #1e293b; color: #94a3b8; border-radius: 4px;">
+                        <option>Inquiry Type: General</option>
+                        <option>Rusangu University Intake</option>
+                        <option>Technical Support</option>
+                        <option>Agent Partnership</option>
+                    </select>
+                    <textarea placeholder="How can we assist your clinical journey?"></textarea>
+                    <button type="button" class="menu-btn" style="width: 100%; padding: 15px;">Submit Inquiry</button>
+                </form>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <div class="contact-info-card">
+                    <h3 class="green-text">Student Support</h3>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">Dedicated assistance for Biomedical Student Association members.</p>
+                    <p style="color: var(--white); margin-top: 10px;">support@biomedaccess.com</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <h3 class="green-text">Agent Portal</h3>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">For inquiries regarding the July Intake and recruitment coordination.</p>
+                    <p style="color: var(--white); margin-top: 10px;">agents@biomedaccess.com</p>
+                </div>
+
+                <div class="contact-info-card" style="border-color: var(--green);">
+                    <h3 class="green-text">Location</h3>
+                    <p style="font-size: 0.9rem; margin-top: 5px;">Rusangu University Network<br>Monze, Zambia</p>
+                </div>
+            </div>
+
+        </div>
+
+        <footer style="text-align: center; margin-top: 60px;">
+            <p style="color: #475569;">&copy; 2026 BiomedAccess | Connectivity for Excellence</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("m");
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>BiomedAccess | Professional Hub</title>
+</head>
+<body>
+
+    <div class="nav-container">
+        <button class="menu-btn" onclick="toggleMenu()">MENU</button>
+        <div class="nav-menu" id="m">
+            <a href="index.html" class="nav-link" style="color: var(--green);">Home Hub</a>
+            <a href="pages/mission.html" class="nav-link">Our Mission</a>
+            <a href="pages/info.html" class="nav-link">Detailed Info</a>
+            <a href="pages/contact.html" class="nav-link">Contact Us</a>
+            <a href="pages/signin.html" class="nav-link">Sign In</a>
+            <a href="pages/signup.html" class="nav-link">Create Account</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Biomed<span class="green-text">Access</span></h1>
+        <p style="color: #94a3b8; font-size: 1.2rem; margin-bottom: 50px;">The Professional Digital Residency for Laboratory Scientists.</p>
+
+        <div class="card">
+            <h2 class="green-text" style="margin-bottom: 20px;">01. The Diagnostic Residency Framework</h2>
+            <p>BiomedAccess is a specialized digital ecosystem established to bridge the critical gap between academic theory and clinical proficiency. In the modern laboratory environment, precision is not just a requirement—it is a life-saving necessity. Our platform provides a centralized, high-fidelity environment for mastering the complexities of Laboratory Medicine.</p>
+            <p style="margin-top: 15px;">We focus on standardizing technical excellence across the Biomedical landscape. By providing 24/7 access to clinical data, standard operating procedures (SOPs), and peer-reviewed morphology archives, we ensure that every professional is equipped with the knowledge needed to reduce diagnostic turnaround times and eliminate pre-analytical errors.</p>
+        </div>
+
+        <div class="card">
+            <h2 class="green-text" style="margin-bottom: 20px;">02. Professional Scientific Pillars</h2>
+            <p>The BiomedAccess platform is architected around the four critical departments of modern diagnostic science, ensuring a comprehensive residency experience:</p>
+            
+            <div style="margin-top: 25px;">
+                <h3 style="color: var(--white); border-bottom: 1px solid var(--green); display: inline-block;">Hematology & Blood Film Morphology</h3>
+                <p style="margin-top: 10px; font-size: 0.95rem;">Master the identification of abnormal cellular structures, from leukemic shifts to parasitic inclusions. We provide high-resolution digital slides that simulate the experience of a 100-cell differential count under oil immersion.</p>
+            </div>
+
+            <div style="margin-top: 25px;">
+                <h3 style="color: var(--white); border-bottom: 1px solid var(--green); display: inline-block;">Clinical Chemistry & Quality Control</h3>
+                <p style="margin-top: 10px; font-size: 0.95rem;">Focusing on biochemical pathways and the rigorous application of Westgard Rules. Professionals learn to interpret analyzer scattergrams and maintain Internal Quality Control (IQC) to ensure the integrity of every metabolite measurement.</p>
+            </div>
+
+            <div style="margin-top: 25px;">
+                <h3 style="color: var(--white); border-bottom: 1px solid var(--green); display: inline-block;">Medical Microbiology & Serology</h3>
+                <p style="margin-top: 10px; font-size: 0.95rem;">Standardizing the protocols for culture media preparation, Gram staining, and antibiotic susceptibility testing (AST). This pillar ensures that pathogen identification remains accurate and reproducible.</p>
+            </div>
+        </div>
+
+        <div class="card" style="border-left: 5px solid var(--green);">
+            <h2 class="green-text" style="margin-bottom: 20px;">03. The Biomedical Student Association</h2>
+            <p>BiomedAccess serves as the digital headquarters for the <b>Biomedical Student Association</b>. We provide a secure, peer-reviewed environment where degree students and internship scientists can collaborate on unique clinical cases and research findings.</p>
+            <p style="margin-top: 15px;">Beyond the lab, we coordinate the professional gateway for the <b>Rusangu University July Intake</b>, providing agents and prospective students with the necessary guidance to navigate the transition from academic study to professional clinical practice.</p>
+        </div>
+        <div class="card">
+    <h2 class="green-text" style="margin-bottom: 25px;">03. Professional Communities & Networking</h2>
+    <p>BiomedAccess is the digital heart of the <b>Biomedical Student Association (BSA)</b>. We believe that diagnostic excellence is a collective effort. By connecting students, interns, and senior scientists, we create a knowledge-sharing loop that strengthens the entire healthcare sector.</p>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px;">
+        
+        <div style="background: rgba(255,255,255,0.03); padding: 20px; border-radius: 8px; border-top: 3px solid var(--green);">
+            <h4 style="color: var(--green);">The Student Hub</h4>
+            <p style="font-size: 0.85rem; margin-top: 10px; color: #cbd5e1;">A dedicated space for Rusangu University degree students to collaborate on biochemistry assignments, share study resources, and prepare for HPCZ licensure exams.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); padding: 20px; border-radius: 8px; border-top: 3px solid var(--green);">
+            <h4 style="color: var(--green);">Agent Coordination</h4>
+            <p style="font-size: 0.85rem; margin-top: 10px; color: #cbd5e1;">Our recruitment agents utilize this portal to manage the <b>July Intake</b> cycle, providing verified information to prospective students and streamlining the application process.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); padding: 20px; border-radius: 8px; border-top: 3px solid var(--green);">
+            <h4 style="color: var(--green);">Case Study Forum</h4>
+            <p style="font-size: 0.85rem; margin-top: 10px; color: #cbd5e1;">A high-security environment for discussing unique clinical findings and morphology cases with peer-reviewed feedback from veteran laboratory scientists.</p>
+        </div>
+
+    </div>
+</div>
+
+        <footer style="text-align: center; margin-top: 80px; color: #475569; font-size: 0.9rem;">
+            &copy; 2026 BiomedAccess | Established for Clinical Excellence.
+        </footer>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("m");
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

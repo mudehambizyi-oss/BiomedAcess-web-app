@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Sign In | BiomedAccess</title>
+</head>
+<body>
+    <div class="auth-bg" style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
+        
+        <div class="card" style="width: 100%; max-width: 400px; margin: 20px;">
+            <h1 style="text-align: center; font-size: 2rem;">Sign <span class="green-text">In</span></h1>
+            <p style="text-align: center; font-size: 0.9rem; margin-bottom: 30px;">Access your clinical dashboard.</p>
+
+            <form id="signin-form">
+                <label style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--green);">EMAIL ADDRESS</label>
+                <input type="email" placeholder="scientist@biomedaccess.com" style="width: 100%; padding: 12px; margin-bottom: 20px; background: #000; border: 1px solid #1e293b; color: #fff; border-radius: 4px;" required>
+
+                <label style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--green);">PASSWORD</label>
+                <input type="password" placeholder="••••••••" style="width: 100%; padding: 12px; margin-bottom: 10px; background: #000; border: 1px solid #1e293b; color: #fff; border-radius: 4px;" required>
+                
+                <div style="text-align: right; margin-bottom: 25px;">
+                    <a href="#" style="color: #475569; font-size: 0.8rem; text-decoration: none;">Forgot Password?</a>
+                </div>
+
+                <button type="button" class="menu-btn" onclick="handleSignIn()" style="width: 100%; padding: 15px;">Enter Residency</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 25px; font-size: 0.9rem;">
+                New Scientist? <a href="signup.html" class="green-text" style="text-decoration: none; font-weight: bold;">Create Account</a>
+            </p>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="../index.html" style="color: #475569; text-decoration: none; font-size: 0.8rem;">← Return to Home Hub</a>
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        function handleSignIn() {
+            // In this front-end version, clicking sign-in grants access 
+            // to the dashboard instantly.
+            window.location.href = "dashboard.html";
+        }
+    </script>
+
+</body>
+</html>

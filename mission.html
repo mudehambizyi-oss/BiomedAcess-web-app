@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Our Mission | BiomedAccess</title>
+</head>
+<body>
+
+    <div class="nav-container">
+        <button class="menu-btn" onclick="toggleMenu()">MENU</button>
+        <div class="nav-menu" id="m">
+            <a href="../index.html" class="nav-link">Home Hub</a>
+            <a href="mission.html" class="nav-link" style="color: var(--green);">Our Mission</a>
+            <a href="info.html" class="nav-link">Detailed Info</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="signin.html" class="nav-link">Sign In</a>
+            <a href="signup.html" class="nav-link">Create Account</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="mission-header">
+            <h1 style="font-size: 3rem;">Strategic <span class="green-text">Mission</span></h1>
+            <p style="max-width: 700px; margin: 0 auto;">Standardizing clinical excellence through digital innovation and technical integrity.</p>
+        </div>
+
+        <div class="card">
+            <h2 class="green-text">The Vision for 2026 and Beyond</h2>
+            <p>Our vision is to become the primary digital residency for Biomedical Scientists in the region. We aim to eradicate diagnostic errors by ensuring that every practitioner—from student to senior scientist—has a high-fidelity reference point for clinical morphology and laboratory standards.</p>
+            <div class="highlight-box">
+                "Behind every specimen is a human life; behind every result is our professional integrity."
+            </div>
+        </div>
+
+        <h2 class="green-text" style="margin: 50px 0 20px 0;">Our Strategic Pillars</h2>
+        <div class="pillar-grid">
+            <div class="pillar-card">
+                <h3>01. Standardization</h3>
+                <p>Aligning all digital resources with the Health Professions Council of Zambia (HPCZ) and international ISO 15189 laboratory standards. We ensure that training protocols are not just theoretical, but clinically validated.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>02. Accessibility</h3>
+                <p>Breaking geographical barriers. Whether a student is in a central hospital in Lusaka or a remote clinic in the North-Western province, BiomedAccess provides equal access to elite diagnostic archives.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>03. Collaboration</h3>
+                <p>Fostering a unified community through the Biomedical Student Association. By sharing unique clinical cases, we build a collective intelligence that strengthens the entire healthcare backbone.</p>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 50px;">
+            <h2 class="green-text">National Healthcare Impact</h2>
+            <p>BiomedAccess is committed to the "Total Quality Management" of laboratory services. By empowering scientists with better tools during their residency, we directly impact:</p>
+            <ul style="list-style: none; margin-top: 15px;">
+                <li style="margin-bottom: 10px;"><b>• Diagnostic Accuracy:</b> Reducing the risk of misidentification in morphology.</li>
+                <li style="margin-bottom: 10px;"><b>• Turnaround Time:</b> Streamlining SOPs for faster, reliable results.</li>
+                <li style="margin-bottom: 10px;"><b>• Professional Growth:</b> Creating a continuous learning cycle for the Rusangu University July intake and beyond.</li>
+            </ul>
+        </div>
+
+        <footer style="text-align: center; margin-top: 60px; color: #475569; font-size: 0.9rem;">
+            <a href="../index.html" style="color: var(--green); text-decoration: none;">← Return to Home Hub</a>
+        </footer>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("m");
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
